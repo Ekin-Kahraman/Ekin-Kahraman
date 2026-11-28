@@ -1,14 +1,5 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Ekin-Kahraman/Ekin-Kahraman/d9141734cef3da9c51df4ad51ea05a4006d3a8a1/assets/profile/workstation-still.svg">
-    <img src="https://raw.githubusercontent.com/Ekin-Kahraman/Ekin-Kahraman/d9141734cef3da9c51df4ad51ea05a4006d3a8a1/assets/profile/workstation.svg" width="700" alt="A visitor exploring Ekin Kahraman’s GitHub profile and LinkedIn at a pixel-art workstation.">
-  </picture>
-</p>
-
-<br>
-
-<p align="center">
-  <picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile/hello-still-dark.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/hello-still-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile/hello-dark.svg">
