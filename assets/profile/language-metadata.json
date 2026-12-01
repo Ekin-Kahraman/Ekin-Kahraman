@@ -1,6 +1,6 @@
 {
   "metric": "Commit contributions by repository primary language",
-  "total": 998,
+  "total": 1007,
   "languages": [
     {
       "language": "Python",
@@ -14,7 +14,7 @@
     },
     {
       "language": "TypeScript",
-      "contributions": 33,
+      "contributions": 34,
       "colour": "#3178c6"
     },
     {
@@ -23,9 +23,9 @@
       "colour": "#f1e05a"
     },
     {
-      "language": "Shell",
-      "contributions": 1,
-      "colour": "#89e051"
+      "language": "Solidity",
+      "contributions": 8,
+      "colour": "#AA6746"
     },
     {
       "language": "Rust",
@@ -34,9 +34,9 @@
     },
     {
       "language": "other",
-      "contributions": 5,
+      "contributions": 6,
       "colour": "#444444"
     }
   ],
-  "snapshotDate": "2026-11-29"
+  "snapshotDate": "2026-12-01"
 }
