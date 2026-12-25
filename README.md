@@ -10,11 +10,14 @@ I lead [RustScenic](https://github.com/Ekin-Kahraman/rustscenic) at [Mount Sinai
 
 | Domain | Experience |
 | --- | --- |
-| Smart contracts | Solidity, Foundry, EVM |
-| Backend engineering | Go, Kafka, Redis, Docker |
-| DeFi | Uniswap, Aave, oracle infrastructure |
-| Blockchain infrastructure | Ethereum clients, RPC, transaction processing |
-| Full-stack Web3 | TypeScript, React, Wagmi, Privy |
-| Systems engineering | Rust, concurrency, performance optimisation |
+| Blockchain infrastructure | Ethereum clients, Go, JSON-RPC, transaction processing, price oracles |
+| Smart contracts | Solidity, EVM, Foundry, fuzz and fork testing |
+| DeFi | Uniswap, Aave, liquidity provision, flash loans |
+| Backend engineering | Distributed systems, Kafka, Redis, REST APIs, concurrency |
+| Systems engineering | Rust, parallel computing, memory optimisation, performance benchmarking |
+| Full-stack development | TypeScript, React, Next.js, Wagmi, Privy, Supabase |
+| Machine learning & data | Python, PyTorch, R, statistical modelling |
+| Scientific computing | Bioinformatics, large-scale single-cell analysis, reproducible pipelines |
+| Infrastructure & tooling | Docker, GitHub Actions, CI/CD, Prometheus, Nextflow |
 
 </details>
