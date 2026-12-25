@@ -1,7 +1,8 @@
 I build blockchain infrastructure primarily in **Go** and **Solidity**.<br>
 At [Mount Sinai’s Huang Lab](https://labs.icahn.mssm.edu/kuanhuanglab/), I lead [RustScenic](https://github.com/Ekin-Kahraman/rustscenic), a **Rust** library for single-cell analysis.
 
-[Email](mailto:evk23umu@uea.ac.uk) · [LinkedIn](https://www.linkedin.com/in/ekinka)
+<a href="mailto:evk23umu@uea.ac.uk" title="Email"><img src="assets/profile/email-mark.svg" width="28" height="24" alt="Email"></a>&ensp;
+<a href="https://www.linkedin.com/in/ekinka" title="LinkedIn"><img src="assets/profile/linkedin-mark.svg" width="24" height="24" alt="LinkedIn"></a>
 
 ## Selected contributions
 
