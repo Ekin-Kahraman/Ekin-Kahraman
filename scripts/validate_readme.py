@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 text = (ROOT / "README.md").read_text()
 assert not re.search(r"<(?:script|style)\b|data:image/", text, re.I), "README must use GitHub-compatible markup"
 for url in (
-    "https://capstone-oracle-omega.vercel.app/",
+    "https://github.com/Ekin-Kahraman/ethereum-price-oracle",
     "https://github.com/Ekin-Kahraman/rustscenic",
     "https://labs.icahn.mssm.edu/kuanhuanglab/",
 ):
