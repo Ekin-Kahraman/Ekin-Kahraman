@@ -3,7 +3,7 @@ At [Mount Sinai’s Huang Lab](https://labs.icahn.mssm.edu/kuanhuanglab/), I lea
 
 <a href="mailto:evk23umu@uea.ac.uk"><img src="assets/profile/email.svg" width="112" height="34" alt="Email Ekin Kahraman"></a>&ensp;<a href="https://www.linkedin.com/in/ekinka"><img src="assets/profile/linkedin.svg" width="112" height="34" alt="LinkedIn"></a>
 
-## Ethereum client contributions
+## Ethereum contributions
 
 | Area | Merged in [Erigon](https://github.com/erigontech/erigon) |
 | :--- | :--- |
@@ -25,7 +25,7 @@ At [Mount Sinai’s Huang Lab](https://labs.icahn.mssm.edu/kuanhuanglab/), I lea
 | **Backend** | Distributed systems, Kafka, Redis, REST APIs, concurrency |
 | **Systems** | Rust, parallel computing, memory optimisation, benchmarking |
 | **Full stack** | TypeScript, React, Next.js, Wagmi, Privy, Supabase |
-| **Infrastructure** | Docker, GitHub Actions, CI/CD, Prometheus, Nextflow |
+| **Tooling** | Docker, GitHub Actions, CI/CD, Prometheus, Nextflow |
 | **Machine learning** | Python, PyTorch, R, statistical modelling |
 | **Scientific computing** | Bioinformatics, large-scale single-cell analysis, reproducible pipelines |
 
