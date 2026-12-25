@@ -5,7 +5,7 @@ At [Mount Sinai’s Huang Lab](https://labs.icahn.mssm.edu/kuanhuanglab/), I lea
 
 ## Selected contributions
 
-| Area | Merged in [Erigon](https://github.com/erigontech/erigon) |
+| Area | Representative work |
 | :--- | :--- |
 | **Builder API** | [Relay payload decoding for Bellatrix and Capella](https://github.com/erigontech/erigon/pull/28389) |
 | **Consensus** | [Attestation validation across the Electra fork](https://github.com/erigontech/erigon/pull/28397) |
