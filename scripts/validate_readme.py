@@ -16,11 +16,8 @@ for url in (
 assert "assets/profile/statistics" not in text, "Keep the chart off the profile"
 for label in ("Ethereum pull requests", "Merged contributions"):
     assert f"[{label}](https://github.com/search?" in text, f"Missing link: {label}"
-for target, image in (
-    ("mailto:evk23umu@uea.ac.uk", "email"),
-    ("https://www.linkedin.com/in/ekinka", "linkedin"),
-):
-    assert f'<a href="{target}"><img src="assets/profile/{image}.svg"' in text, image
+contacts = "[Email](mailto:evk23umu@uea.ac.uk) · [LinkedIn](https://www.linkedin.com/in/ekinka)"
+assert f"\n\n{contacts}\n\n" in text, "Keep contact links in a separate paragraph"
 assert "Open to" not in text and "Telegram" not in text
 assert 'href="#pinned-projects"' not in text
 for path in re.findall(r'(?:src|srcset)="(assets/[^\"]+)"', text):
