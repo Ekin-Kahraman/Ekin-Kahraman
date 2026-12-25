@@ -13,6 +13,9 @@ for url in (
     "https://labs.icahn.mssm.edu/kuanhuanglab/",
 ):
     assert f"]({url})" in text, f"Missing project link: {url}"
+assert "assets/profile/statistics" not in text, "Keep the chart off the profile"
+for label in ("Ethereum pull requests", "Merged contributions"):
+    assert f"[{label}](https://github.com/search?" in text, f"Missing link: {label}"
 for target, image in (
     ("mailto:evk23umu@uea.ac.uk", "email"),
     ("https://www.linkedin.com/in/ekinka", "linkedin"),

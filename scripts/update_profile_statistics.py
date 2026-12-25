@@ -5,7 +5,6 @@ from datetime import date, datetime, timezone
 import json
 import math
 from pathlib import Path
-import re
 import subprocess
 import xml.etree.ElementTree as ET
 
@@ -204,32 +203,12 @@ def update_languages(graphic, data):
         angle = end
 
 
-def pin_readme(revision):
-    if not re.fullmatch(r"[a-f0-9]{40}", revision):
-        raise ValueError("Expected a full asset commit SHA")
-    path = ROOT / "README.md"
-    text = path.read_text()
-    text, count = re.subn(
-        r"https://raw\.githubusercontent\.com/Ekin-Kahraman/Ekin-Kahraman/[a-f0-9]{40}/assets/profile/(statistics-(?:still-)?(?:dark|light)\.svg)",
-        lambda m: f"https://raw.githubusercontent.com/Ekin-Kahraman/Ekin-Kahraman/{revision}/assets/profile/{m[1]}", text)
-    if count != 4:
-        raise ValueError("Expected exactly four statistics image URLs")
-    year = json.loads((ASSETS / "statistics-metadata.json").read_text())["year"]
-    text = re.sub(r"from=\d{4}-01-01&amp;to=\d{4}-12-31", f"from={year}-01-01&amp;to={year}-12-31", text)
-    text = re.sub(r"Ekin Kahraman’s \d{4} contribution skyline", f"Ekin Kahraman’s {year} contribution skyline", text)
-    path.write_text(text)
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--year", type=int, default=datetime.now(timezone.utc).year)
     parser.add_argument("--input", type=Path, help="Saved contributionsCollection JSON for reproducible checks")
     parser.add_argument("--force", action="store_true", help="Regenerate artwork even if the data is unchanged")
-    parser.add_argument("--pin-readme", help="Point README images at a published asset commit")
     args = parser.parse_args()
-    if args.pin_readme:
-        pin_readme(args.pin_readme)
-        return
     collection = json.loads(args.input.read_text()) if args.input else read_live_data(args.year)
     snapshot, language_data = normalize(collection, args.year)
     old_snapshot = json.loads((ASSETS / "statistics-metadata.json").read_text())
