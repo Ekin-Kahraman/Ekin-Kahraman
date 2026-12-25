@@ -7,23 +7,28 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 text = (ROOT / "README.md").read_text()
 assert not re.search(r"<(?:script|style)\b|data:image/", text, re.I), "README must use GitHub-compatible markup"
-for term in ("Creator of RustScenic.", "Leading RustScenic’s development", "Huang Lab", "Kuan-Lin Huang", "Connect With Me", "Statistics", "Open-source contributions", "Pinned projects below", "4× faster", "~97% lower peak memory"):
-    assert term in text, f"Missing approved content: {term}"
+for url in (
+    "https://capstone-oracle-omega.vercel.app/",
+    "https://github.com/Ekin-Kahraman/rustscenic",
+    "https://labs.icahn.mssm.edu/kuanhuanglab/",
+):
+    assert f"]({url})" in text, f"Missing project link: {url}"
+for target, image in (
+    ("mailto:evk23umu@uea.ac.uk", "email"),
+    ("https://www.linkedin.com/in/ekinka", "linkedin"),
+):
+    assert f'<a href="{target}"><img src="assets/profile/{image}.svg"' in text, image
 assert "Open to" not in text and "Telegram" not in text
-assert text.count("mailto:evk23umu@uea.ac.uk") == 1
-assert "pinned-projects" not in text, "The projects cue must not leave a fragment that redirects on refresh"
-assert "See what I’ve built" not in text, "Keep the old projects banner removed"
-project_footer = text.rsplit("\n---\n", 1)[-1]
-assert 'src="assets/profile/projects-arrow.svg" width="144" height="176"' in project_footer, "Keep the prominent arrow below the section divider"
-assert not re.search(r"<(?:a|details|summary)\b", project_footer), "The arrow must stay a visual cue without links or an expanded list"
-assert "Open-source contributions" not in project_footer, "Keep the arrow separate from Open-source contributions"
+assert 'href="#pinned-projects"' not in text
 for path in re.findall(r'(?:src|srcset)="(assets/[^\"]+)"', text):
     assert (ROOT / path).is_file(), f"Missing image: {path}"
 for path in (ROOT / "assets/profile").glob("*.svg"):
     graphic = ET.parse(path).getroot()
     assert not any(n.tag.rsplit("}", 1)[-1] == "script" for n in graphic.iter()), path
 projects = json.loads((ROOT / "scripts/pinned-projects.json").read_text())
-assert len(projects) == 6 and projects[0]["name"] == "rustscenic" and projects[1]["name"] == "safetynett"
+names = [p["name"] for p in projects]
+assert len(projects) == len(set(names)) == 6
+assert names[:2] == ["capstone-oracle", "rustscenic"]
 assert all(len(p["description"]) <= 350 for p in projects)
 ns = "{http://www.w3.org/2000/svg}"
 graphic = ET.parse(ROOT / "assets/profile/statistics.svg").getroot()
