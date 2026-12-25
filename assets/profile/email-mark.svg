@@ -1,14 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" color="#172c2a" role="img">
   <title>Email</title>
-  <style>
-    svg { color: #172c2a }
-    .frame { fill: #feaf00; stroke: #ea9617 }
-    @media (prefers-color-scheme: dark) {
-      svg { color: #feaf00 }
-      .frame { fill: #172c2a; stroke: #3f6a60 }
-    }
-  </style>
-  <rect class="frame" x=".5" y=".5" width="35" height="35" rx="9.5"/>
+  <rect width="36" height="36" rx="10" fill="#feae00"/>
   <g fill="none" stroke="currentColor" stroke-width="2">
     <rect x="8" y="10" width="20" height="16" rx="3"/>
     <path d="M8.75 11.5 16.6 17.3a2.35 2.35 0 0 0 2.8 0l7.85-5.8"/>
