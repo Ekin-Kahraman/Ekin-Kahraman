@@ -1,10 +1,10 @@
 {
   "metric": "Commit contributions by repository primary language",
-  "total": 1037,
+  "total": 1040,
   "languages": [
     {
       "language": "Python",
-      "contributions": 910,
+      "contributions": 270,
       "colour": "#3572A5"
     },
     {
@@ -29,12 +29,12 @@
     },
     {
       "language": "Rust",
-      "contributions": 1,
+      "contributions": 642,
       "colour": "#dea584"
     },
     {
       "language": "other",
-      "contributions": 9,
+      "contributions": 11,
       "colour": "#444444"
     }
   ],
