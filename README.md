@@ -5,10 +5,10 @@ At [Mount Sinai’s Huang Lab](https://labs.icahn.mssm.edu/kuanhuanglab/), I lea
 
 ## Selected contributions
 
-| Area | Merged in [Erigon](https://github.com/erigontech/erigon) (Ethereum client) |
+| Area | Merged in [Erigon](https://github.com/erigontech/erigon) |
 | :--- | :--- |
-| **API integration** | [Fixed HTTP 500 errors on valid relay responses](https://github.com/erigontech/erigon/pull/28389) |
-| **Data validation** | [Enforced attestation rules by protocol version](https://github.com/erigontech/erigon/pull/28397) |
+| **Builder API** | [Relay payload decoding for Bellatrix and Capella](https://github.com/erigontech/erigon/pull/28389) |
+| **Consensus** | [Attestation validation across the Electra fork](https://github.com/erigontech/erigon/pull/28397) |
 
 [Ethereum pull requests](https://github.com/search?q=author%3AEkin-Kahraman+is%3Apr+repo%3Aethereum%2Fgo-ethereum+repo%3Aerigontech%2Ferigon+repo%3Afoundry-rs%2Fforge-std&type=pullrequests) · [Merged contributions](https://github.com/search?q=author%3AEkin-Kahraman+is%3Apr+is%3Amerged+-user%3AEkin-Kahraman+-org%3AUEABIO&type=pullrequests)
 
