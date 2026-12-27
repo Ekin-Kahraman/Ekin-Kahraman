@@ -4,7 +4,7 @@ At [Mount Sinai’s Huang Lab](https://labs.icahn.mssm.edu/kuanhuanglab/), I lea
 <a href="mailto:evk23umu@uea.ac.uk" title="Email"><img src="assets/profile/email-mark.svg" width="36" height="36" alt="Email"></a>&nbsp;
 <a href="https://www.linkedin.com/in/ekinka" title="LinkedIn"><img src="assets/profile/linkedin-mark.svg" width="36" height="36" alt="LinkedIn"></a>
 
-## Selected contributions
+## Selected open-source contributions
 
 | Area | Representative work |
 | :--- | :--- |
