@@ -11,8 +11,6 @@ At [Mount Sinai’s Huang Lab](https://labs.icahn.mssm.edu/kuanhuanglab/), I lea
 | **Builder API** | [Relay payload decoding for Bellatrix and Capella](https://github.com/erigontech/erigon/pull/28389) |
 | **Consensus** | [Attestation validation across the Electra fork](https://github.com/erigontech/erigon/pull/28397) |
 
-[Merged contributions](https://github.com/search?q=author%3AEkin-Kahraman+is%3Apr+is%3Amerged+-user%3AEkin-Kahraman+-org%3AUEABIO&type=pullrequests)
-
 ---
 
 <details>

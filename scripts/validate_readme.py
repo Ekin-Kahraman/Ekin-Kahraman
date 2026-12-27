@@ -15,7 +15,7 @@ for url in (
     assert f"]({url})" in text, f"Missing project link: {url}"
 assert "assets/profile/statistics" not in text, "Keep the chart off the profile"
 assert "[Ethereum PRs](" not in text, "Keep the general PR list off the profile"
-assert "[Merged contributions](https://github.com/search?" in text, "Missing merged contributions link"
+assert "[Merged contributions](" not in text, "Keep the merged PR list off the profile"
 contacts = text.split("\n\n")[1]
 for label, target in (
     ("Email", "mailto:evk23umu@uea.ac.uk"),
