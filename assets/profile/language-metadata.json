@@ -1,10 +1,10 @@
 {
   "metric": "Commit contributions by repository primary language",
-  "total": 1049,
+  "total": 1039,
   "languages": [
     {
       "language": "Python",
-      "contributions": 284,
+      "contributions": 274,
       "colour": "#3572A5"
     },
     {
@@ -38,5 +38,5 @@
       "colour": "#444444"
     }
   ],
-  "snapshotDate": "2026-12-26"
+  "snapshotDate": "2026-12-27"
 }
