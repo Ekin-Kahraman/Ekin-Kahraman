@@ -8,6 +8,7 @@ At [Mount Sinai’s Huang Lab](https://labs.icahn.mssm.edu/kuanhuanglab/), I lea
 
 | Area | Representative work |
 | :--- | :--- |
+| **P2P networking** | [Fault isolation in transaction propagation](https://github.com/erigontech/erigon/pull/28491) |
 | **Builder API** | [Relay payload decoding for Bellatrix and Capella](https://github.com/erigontech/erigon/pull/28389) |
 | **Consensus** | [Attestation validation across the Electra fork](https://github.com/erigontech/erigon/pull/28397) |
 
