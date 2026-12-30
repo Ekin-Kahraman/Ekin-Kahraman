@@ -21,14 +21,14 @@ At [Mount Sinai’s Huang Lab](https://labs.icahn.mssm.edu/kuanhuanglab/), I lea
 
 | Domain | Experience |
 | :--- | :--- |
-| **Blockchain** | Go, Ethereum clients, JSON-RPC, transaction processing, [price oracles](https://github.com/Ekin-Kahraman/ethereum-price-oracle) |
-| **Smart contracts** | Solidity, EVM, Foundry, fuzz and fork testing |
-| **DeFi** | [Aave V3 flash loans](https://github.com/Ekin-Kahraman/aave-flash-loan), Uniswap, liquidity provision |
-| **Backend** | Distributed systems, Kafka, Redis, REST APIs, concurrency |
-| **Systems** | Rust, parallel computing, memory optimisation, benchmarking |
-| **Full stack** | TypeScript, React, Next.js, Wagmi, Privy, Supabase |
-| **Tooling** | Docker, GitHub Actions, CI/CD, Prometheus, Nextflow |
+| **Blockchain infrastructure** | Ethereum clients, EVM, consensus, P2P networking, JSON-RPC |
+| **Systems engineering** | Go, Rust, concurrency, memory optimisation, benchmarking |
+| **Smart contracts** | Solidity, Foundry, fuzz testing, mainnet fork testing |
+| **DeFi** | [Price oracles](https://github.com/Ekin-Kahraman/ethereum-price-oracle), [Aave V3 flash loans](https://github.com/Ekin-Kahraman/aave-flash-loan), Uniswap |
+| **Backend engineering** | Distributed systems, Kafka, Redis, REST APIs, key-value databases |
+| **Full-stack Web3** | TypeScript, React, Next.js, Wagmi, Privy |
+| **Infrastructure & tooling** | Docker, GitHub Actions, CI/CD, Prometheus |
 | **Machine learning** | Python, PyTorch, R, statistical modelling |
-| **Scientific computing** | Bioinformatics, large-scale single-cell analysis, reproducible pipelines |
+| **Scientific computing** | RustScenic, single-cell analysis, Nextflow, parallel computing |
 
 </details>
