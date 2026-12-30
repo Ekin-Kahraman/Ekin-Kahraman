@@ -8,10 +8,10 @@ At [Mount Sinai’s Huang Lab](https://labs.icahn.mssm.edu/kuanhuanglab/), I lea
 
 | Area | Representative work |
 | :--- | :--- |
+| **EVM optimisation** | [Faster contract proof execution in the EVM interpreter](https://github.com/erigontech/erigon/pull/28701) |
 | **Engine API** | [Fork choice validation before catch-up execution](https://github.com/erigontech/erigon/pull/28490) |
 | **P2P networking** | [Fault isolation in transaction propagation](https://github.com/erigontech/erigon/pull/28491) |
 | **JSON-RPC** | [Post-transaction account state without block replay](https://github.com/erigontech/erigon/pull/28687) |
-| **Database internals** | [Stale cursor fix for deletes in MDBX overlays](https://github.com/erigontech/erigon/pull/28705) |
 | **Consensus** | [Beacon block header and attestation validation](https://github.com/erigontech/erigon/pull/28416) |
 
 ---
