@@ -1,19 +1,19 @@
 {
-  "totalContributions": 0,
+  "totalContributions": 3,
   "year": 2027,
   "contributionTypes": {
-    "Commit": 0,
+    "Commit": 1,
     "Issue": 0,
-    "PullReq": 0,
+    "PullReq": 1,
     "Review": 0,
     "Repo": 0
   },
   "contributionDays": [
     {
       "date": "2027-01-01",
-      "contributionCount": 0,
+      "contributionCount": 3,
       "weekday": 5,
-      "contributionLevel": "NONE"
+      "contributionLevel": "FOURTH_QUARTILE"
     },
     {
       "date": "2027-01-02",
